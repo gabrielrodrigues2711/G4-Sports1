@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Loja · G4 Sports</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/script.js"></script>
+</head>
+<body>
+ <header class="site-header">
+  <a class="logo" href="index.html">G4 <span>Sports</span></a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a class="active" href="loja.html">Loja</a>
+    <a href="carrinho.html">Carrinho <span id="cartCount" class="badge">0</span></a>
+    <a id="userLink" href="login.html">Login</a>
+    <a href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Loja</h1>
+
+  <div class="shop-layout">
+    <aside class="shop-sidebar">
+      <h2>Filtros</h2>
+      <label>
+        Buscar produto
+        <input id="q" type="search" placeholder="Digite o nome do produto">
+      </label>
+      <label>
+        Categoria
+        <select id="cat">
+          <option value="">Todas as categorias</option>
+          <option value="Futebol">Futebol</option>
+          <option value="Futevôlei">Futevôlei</option>
+          <option value="Basquete">Basquete</option>
+          <option value="Fitness">Fitness</option>
+          <option value="Lutas">Lutas</option>
+        </select>
+      </label>
+    </aside>
+
+    <section>
+      <div class="shop-main-header">
+        <h2>Todos os produtos</h2>
+        <p class="muted">Use os filtros ao lado para encontrar o que você precisa.</p>
+      </div>
+
+      <div id="gridProdutos" class="grid"></div>
+    </section>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <p>Projeto acadêmico — Grupo 04 · G4 Sports</p>
+</footer>
+</body>
+</html>

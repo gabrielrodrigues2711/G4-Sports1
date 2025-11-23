@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Produto - G4 Sports</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="assets/style.css">
+
+  <!-- Primeiro o script principal do site -->
+  <script defer src="assets/script.js"></script>
+  <!-- Depois o script específico da página de produto -->
+  <script defer src="assets/product.js"></script>
+</head>
+
+
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">G4 <span>Sports</span></a>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="loja.html">Loja</a>
+      <!-- AQUI está o badge do carrinho, igual nas outras páginas -->
+      <a href="carrinho.html">
+        Carrinho <span id="cartCount" class="badge">0</span>
+      </a>
+      <a id="userLink" href="login.html">Login</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+<main class="container">
+  <h1>Detalhes do produto</h1>
+
+  <!-- É AQUI que o JS vai montar o conteúdo -->
+  <div id="productDetail" class="product-page"></div>
+</main>
+
+
+  <footer class="site-footer">
+    <p>Projeto acadêmico — Grupo 04 · G4 Sports</p>
+  </footer>
+</body>
+</html>

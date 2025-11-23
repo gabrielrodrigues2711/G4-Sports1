@@ -1,0 +1,910 @@
+[
+
+  {
+    "id": 1,
+    "name": "Chuteira Nike Phantom GX Elite",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 699.90,
+    "image": "https://imgnike-a.akamaihd.net/360x360/02910115A10.jpg",
+    "description": "Chuteira de alto desempenho com excelente tração e precisão."
+  },
+  {
+    "id": 2,
+    "name": "Chuteira Adidas X Speedflow",
+    "brand": "Adidas",
+    "category": "Futebol",
+    "price": 649.90,
+    "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/11f77537571143d5a55bad2101364768_9366/Chuteira_X_Speedflow.1_Society_Vermelho_FY3280_01_standard.jpg",
+    "description": "Modelo leve com foco em velocidade e estabilidade."
+  },
+  {
+    "id": 3,
+    "name": "Chuteira Puma Future Pro",
+    "brand": "Puma",
+    "category": "Futebol",
+    "price": 579.90,
+    "image": "https://images.puma.com/image/upload/f_auto,q_auto,w_600,b_rgb:FAFAFA/global/108140/02/sv01/fnd/BRA/fmt/png",
+    "description": "Chuteira com ajuste dinâmico e controle superior."
+  },
+  {
+    "id": 4,
+    "name": "Tênis Society Umbro Motion",
+    "brand": "Umbro",
+    "category": "Futebol",
+    "price": 299.90,
+    "image": "https://m.media-amazon.com/images/I/81W12Nf3h5L._AC_SX569_.jpg",
+    "description": "Solado resistente e conforto ideal para society."
+  },
+  {
+    "id": 5,
+    "name": "Camisa Seleção Brasileira 2024",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 299.90,
+    "image": "https://www.futebolreligiao.com.br/image/cache/catalog/Brasil/Camisa%20I%20Sele%C3%A7%C3%A3o%20do%20Brasil%202024%20Home-900x900.jpg",
+    "description": "Camisa oficial da Seleção Brasileira com tecido respirável."
+  },
+  {
+    "id": 6,
+    "name": "Camisa PSG Oficial 2024/25",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 349.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRGMuPE7I-MZAPW5ahduX_bWmbFxdAUkMbdd60wxc-RgA-iwaOh7vToum0Nv_Gl-Pv0Z7MWZHNy1iqbIb20n9fKuhxApsWjlYx_HGQP9jA8pUAhOFYfkHuk",
+    "description": "Modelo premium do Paris Saint-Germain."
+  },
+  {
+    "id": 7,
+    "name": "Short Nike Dri-Fit Masculino",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 119.90,
+    "image": "https://imgnike-a.akamaihd.net/360x360/007219IDA3.jpg",
+    "description": "Short leve ideal para treinos intensos."
+  },
+  {
+    "id": 8,
+    "name": "Meião Adidas Profissional",
+    "brand": "Adidas",
+    "category": "Futebol",
+    "price": 39.90,
+    "image": "https://static.netshoes.com.br/produtos/meiao-adidas-milano-23/06/FB8-5150-006/FB8-5150-006_zoom1.jpg?ts=1763781576&ims=1088x",
+    "description": "Meião reforçado e confortável para jogo."
+  },
+  {
+    "id": 9,
+    "name": "Luva de Goleiro Poker Pro Defender",
+    "brand": "Poker",
+    "category": "Futebol",
+    "price": 219.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/671591/luva_futebol_de_campo_profissional_champion_8_extended_01055_15089_variacao_95011_3_452a03f9f25def1c57bc388c8c184383.jpg",
+    "description": "Aderência profissional e proteção extra."
+  },
+  {
+    "id": 10,
+    "name": "Luva Adidas Predator Pro",
+    "brand": "Adidas",
+    "category": "Futebol",
+    "price": 499.90,
+    "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/7acd44d732f54a25b4c164a2e2b3ce8e_9366/Luvas_Hibridas_Predator_Pro_Azul_IA0858_01_standard.jpg",
+    "description": "Luva premium com palma aderente."
+  },
+  {
+    "id": 11,
+    "name": "Bola Nike Flight Oficial",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 499.90,
+    "image": "https://imgnike-a.akamaihd.net/360x360/07425051A1.jpg",
+    "description": "Bola oficial com tecnologia Aerowsculpt."
+  },
+  {
+    "id": 12,
+    "name": "Bola Adidas Al Rihla Original",
+    "brand": "Adidas",
+    "category": "Futebol",
+    "price": 399.90,
+    "image": "https://assets.adidas.com/images/h_2000,f_auto,q_auto,fl_lossy,c_fill,g_auto/3f6dcc811fbe49a38397134fbfc5c3f9_9366/Bola_FIFA_World_Cup_26tm_Trionda_Training_Branco_JD8032_01_00_standard.jpg",
+    "description": "Modelo inspirado na Copa do Mundo."
+  },
+  {
+    "id": 13,
+    "name": "Mochila Adidas Stadium III",
+    "brand": "Adidas",
+    "category": "Futebol",
+    "price": 199.90,
+    "image": "https://m.media-amazon.com/images/I/915k7JyNxOL.jpg",
+    "description": "Compartimentos amplos e resistentes."
+  },
+  {
+    "id": 14,
+    "name": "Mochila Nike Club Team",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 249.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTujZlklgQulxBpS8oiPcrwzMOooiQEGxFDabkRYTNfhlJknG_32aQZwKbGNJ_mQ9SeNxutAOFy4WN2rDxXvx5M2xwoMdqd9Y0GI4kO3Jd6h2WNzTucDQbRDQ",
+    "description": "Design moderno com espaço interno grande."
+  },
+  {
+    "id": 15,
+    "name": "Garrafa Térmica HydroPeak 1L",
+    "brand": "HydroPeak",
+    "category": "Futebol",
+    "price": 129.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ_EfiLRwdKjE9JxMGgWO3RtV-s-FyUmWZJpOgStK_FHVaKmnn-Yz4mvovvEJUC3peWuCIBUdsihyjxS2W2Qvy4Hd-DgWTg6V1VQeWRWGJIntJLwmicjMBVNxt6lyBvRcVIDXM7J3U&usqp=CAc",
+    "description": "Aço inox de dupla parede com isolamento."
+  },
+  {
+    "id": 16,
+    "name": "Garrafa Nike Sport 600ml",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 59.90,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ-8ZXgvLGpeqwfAHoIiTV1ms5zSe9IlvaVNkTpZZ3HB0N2NoHox23vgoKCNMRi7lPI7zaxgCOGEz6-vviDI8DfwrVhTs4n80IY2diBnAoYkF3FfVR4yjdcoaidVGxAvJ5ptA8xCnQ&usqp=CAc",
+    "description": "Modelo leve e fácil de transportar."
+  },
+  {
+    "id": 17,
+    "name": "Kit Cones para Treino (10 unidades)",
+    "brand": "G4 Sports",
+    "category": "Futebol",
+    "price": 49.90,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTF8CcJIU1nNhuC6TeWSXPHbSJ4vcyJfn_5e_TmiYT_6a04LbuJ6WfORhaeYGPBM8lQDKxI7QGG_lrJHgIdRE3ybd__abxCGHcwN-FL_BILOD2xkXyu1Khttg",
+    "description": "Cones duráveis para treinos funcionais."
+  },
+  {
+    "id": 18,
+    "name": "Caneleira Nike Mercurial",
+    "brand": "Nike",
+    "category": "Futebol",
+    "price": 89.90,
+    "image": "https://bayard.vtexassets.com/arquivos/ids/3422715-800-auto?v=638833676760500000&width=800&height=auto&aspect=true",
+    "description": "Proteção leve com ótimo encaixe."
+  },
+  {
+    "id": 19,
+    "name": "Bomba de Ar G4 Sports",
+    "brand": "G4 Sports",
+    "category": "Futebol",
+    "price": 39.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQdL_9Tj-Xe-E2LbY430N5Ga8r6GT7FABdndsliBUzsMyylwulbcSzY_I7SOBaGxxUeW8veYz7LuJOsB7CLFfzi-w71A4mpMhynd-R4awA4JpU5pdUsyaXZMQ",
+    "description": "Compacta, acompanha agulha."
+  },
+  {
+    "id": 20,
+    "name": "Rede de Gol Penalty 7x2m",
+    "brand": "Penalty",
+    "category": "Futebol",
+    "price": 219.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRfNuG0rH9pLiguXsERNMNN5JWu9k1XC-_uDf1xtawpEyx7wOjfPL2fh2fdX_1yQedqRhn8cvQHbs0wKS3qGT402O0DqR4DR1fFbfin5LTIHg5VZ4_s4WoN",
+    "description": "Rede resistente ideal para partidas."
+  },
+
+
+  {
+    "id": 21,
+    "name": "Bola Spalding NBA Oficial",
+    "brand": "Spalding",
+    "category": "Basquete",
+    "price": 399.90,
+    "image": "https://m.media-amazon.com/images/I/711nQzVrEZL._AC_SY300_SX300_QL70_ML2_.jpg",
+    "description": "Bola oficial com grip excepcional."
+  },
+  {
+    "id": 22,
+    "name": "Bola Wilson Evolution",
+    "brand": "Wilson",
+    "category": "Basquete",
+    "price": 279.90,
+    "image": "https://m.media-amazon.com/images/I/81YtZkCwYlL._AC_UF1000,1000_QL80_.jpg",
+    "description": "Feita para quadras indoor com toque suave."
+  },
+  {
+    "id": 23,
+    "name": "Tênis Jordan One Take 4",
+    "brand": "Jordan",
+    "category": "Basquete",
+    "price": 799.90,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR19tEzhajRwOL-P83Fv5IKaWYbB-bOl9xgKnwyUwRRYls0Cjg0WelM3a90HForgcacDQYwi3rLUgltEiSmDyLn6jpVXl-En9mDsMbjN-SNVKro27aHhE11Qw",
+    "description": "Amortecimento superior e estabilidade."
+  },
+  {
+    "id": 24,
+    "name": "Tênis Adidas Dame 8",
+    "brand": "Adidas",
+    "category": "Basquete",
+    "price": 699.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTcQX6xhAqKfHFNaoyNGguT1WOBLIKksXLuCIp5Y9Bg0ohmhXb88Dfhm82WkEDe_Dc1FQ0Jj3Q7C7JY7NynK0RQjuRvUYM8vpRs1uYmff-6zEPDRCrJ72jh",
+    "description": "Modelo de alta performance para agilidade."
+  },
+  {
+    "id": 25,
+    "name": "Camisa Los Angeles Lakers Oficial",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 349.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTSO3GIai9SLJdXWIy7KO-_6JCcO4TEfqLFlxoh8RIX99aLwpQyu2mm_2MC0asRzbQeL2d-weEf-GRTgwJgQl_VJB2XaajiYNgIaOUYxNMhtrPhBCWeSGjr",
+    "description": "Modelo oficial da NBA, conforto premium."
+  },
+  {
+    "id": 26,
+    "name": "Camisa Chicago Bulls Jordan",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 379.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRJQ3OsMdTbYsAZ7Ng9So-VPB_t3OceVUM-j5xYri-B4u5LGNU1DZvS_QwKhh1DZXF8KOAttlaoBDlR2OyxfeMNi7NJkpOLvlOqWK_H5MbD9CquuC8qflwT",
+    "description": "Estampa clássica da lenda Michael Jordan."
+  },
+  {
+    "id": 27,
+    "name": "Short NBA Brooklyn Nets Preto",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 149.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/1044362/shorts_nba_brooklyn_nets_icon_edition_20_21_preto_1571_1_9e34a1ff75afdf0bbe9fd7f83ec50c90.jpg",
+    "description": "Short leve com tecido respirável."
+  },
+  {
+    "id": 28,
+    "name": "Short Lakers Amarelo",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 149.90,
+    "image": "https://imgnike-a.akamaihd.net/1300x1300/0048320LA9.jpg",
+    "description": "Modelo oficial da franquia californiana."
+  },
+  {
+    "id": 29,
+    "name": "Joelheira Spalding Profissional",
+    "brand": "Spalding",
+    "category": "Basquete",
+    "price": 69.90,
+    "image": "https://m.media-amazon.com/images/I/717zhChfJWL._AC_UF1000,1000_QL80_.jpg",
+    "description": "Proteção reforçada com excelente conforto."
+  },
+  {
+    "id": 30,
+    "name": "Cotoveleira Pro Flex",
+    "brand": "Jordan",
+    "category": "Basquete",
+    "price": 59.90,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ9YugGXILbgH8Omb901f3fFg7RY5raCchGywY7fHWogaAqdhFn5qJ1RNDAIpsorHC6FTm0X8ZxQJU-zDfiM6XNYCxerdKmZszl8NSnmGZh4HMYCq5AbQQs7r6dIACDZ4cI-cmXOlmB-g&usqp=CAc",
+    "description": "Ajuste firme para proteção durante o jogo."
+  },
+  {
+    "id": 31,
+    "name": "Suporte de Tornozelo Nike",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 79.90,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSgbR_jk18SWpQ_nzR2ctsFOl6Vqn0MQaTXmDkq3DAIxqsGYsu6a0koyP0JE1OrRv4qbwBILaeqggwNPxuQA7l_6Phri-2jQsSooaiSIkLpdU5UWghvNP--",
+    "description": "Estabilidade extra para evitar lesões."
+  },
+  {
+    "id": 32,
+    "name": "Grip Booster Anti-suor",
+    "brand": "Jordan",
+    "category": "Basquete",
+    "price": 29.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR_ggzNLac8OkV0Uh1fjzMEbOapWQo4HPpASASW6FvhffKHb-lv7FJrxIary2jrSWtjeCMn-pe6mANSdl24OblWdG3UKUhlULs5gRXHXfIyseM4qB3hXDU0Sg",
+    "description": "Aumenta a aderência das mãos."
+  },
+  {
+    "id": 33,
+    "name": "Mochila Spalding Shooter",
+    "brand": "Spalding",
+    "category": "Basquete",
+    "price": 219.90,
+    "image": "https://m.magazineluiza.com.br/a-static/420x420/mochila-de-basquete-spalding-compartimento-para-bolas-e-sapatos/nocnocestadosunidos/buybox-cpb0dp7w9tbp/5e9ea90702ed66543fd50c2bed0ff601.jpeg",
+    "description": "Espaço para bola e itens de treino."
+  },
+  {
+    "id": 34,
+    "name": "Headband Jordan Preta",
+    "brand": "Jordan",
+    "category": "Basquete",
+    "price": 39.90,
+    "image": "https://static.prospin.com.br/media/catalog/product/cache/6e59e4946046b080cb91aa3230980e44/a/c/ac4093-010-testeira-nike-headband-jordan-preta-e-branca.jpg",
+    "description": "Faixa confortável e absorvente."
+  },
+  {
+    "id": 35,
+    "name": "Faixas de Resistência (5un)",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 79.90,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/51I3-U7M7JL._AC_UL495_SR435,495_.jpg",
+    "description": "Kit versátil para exercícios funcionais."
+  },
+  {
+    "id": 36,
+    "name": "Camiseta Jordan Jumpman",
+    "brand": "Jordan",
+    "category": "Basquete",
+    "price": 129.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRBtHiQLAAA5WBzpuD9oIj3aLxuQVOGvgFpCu4ANKoaA0tTndKmHPVyxbom24p9aRwGh4Ze-PLSL1YCV31L0NVakG2bh4Wn874UaoRwPhwPbiCCtq53RQR8hLb7PUTsR5z61Zaoog&usqp=CAc",
+    "description": "Camiseta leve com logo icônico."
+  },
+  {
+    "id": 37,
+    "name": "Jaqueta Lakers Championship",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 449.90,
+    "image": "https://jeffhamiltonshop.com/cdn/shop/products/42_eb2adec1-714c-4307-803a-1ae51bdd617b.jpg?v=1748367276",
+    "description": "Jaqueta inspirada nos títulos da franquia."
+  },
+  {
+    "id": 38,
+    "name": "Tornozeleira G4 Sports Pro",
+    "brand": "G4 Sports",
+    "category": "Basquete",
+    "price": 49.90,
+    "image": "https://www.marinbrasil.com.br/_next/image?url=https%3A%2F%2Fmarinbrasil.vtexassets.com%2Farquivos%2Fids%2F176344%2Ftornozeleira_0.jpg%3Fv%3D638636676978700000&w=1440&q=75",
+    "description": "Apoio leve para treinos."
+  },
+  {
+    "id": 39,
+    "name": "Meia Nike Elite Basketball",
+    "brand": "Nike",
+    "category": "Basquete",
+    "price": 39.90,
+    "image": "https://static.lojanba.com/produtos/meia-nike-nba-cano-alto-elite-crew/28/HZM-0532-028/HZM-0532-028_zoom1.jpg?ts=1689871041",
+    "description": "Meia acolchoada para conforto máximo."
+  },
+  {
+    "id": 40,
+    "name": "Bolsa Porta-bola Spalding",
+    "brand": "Spalding",
+    "category": "Basquete",
+    "price": 89.90,
+    "image": "https://jomasports.vtexassets.com/arquivos/ids/182637/porta-bola-spalding-bag-10-tamanho-unico-cor-preto_0.jpg?v=638442085313770000",
+    "description": "Bolsa prática para transporte de bola."
+  },
+
+  {
+    "id": 41,
+    "name": "Halteres 5kg Par",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 89.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRVrWoDFVtZVIMle9hVpI6LliLV1htjUFdmMqE7KgoHI1JqDNvAxCDVdd13bz2-_mOi0_9OzMSNjR2hD5oaVmG45rWTthqE6C7j63gnHkb60CcPrZ39tXKZ2VZhde1TYWqwXuFJUA&usqp=CAc",
+    "description": "Par de halteres com pegada ergonômica."
+  },
+  {
+    "id": 42,
+    "name": "Halteres 10kg Par",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 149.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSdF4RKxTEMj0KVXU_XkRe8iY6wr8zHoAiTDWylRYsEPMe6z0b2YyZSYPowWt8_yEpl7tqCk-sCj_6FfqEv-dsIcQaM29IWI1cs-qFiZmhaf9gZedPMyRXnsiV5QqBI3J2v_jR1dQ&usqp=CAc",
+    "description": "Ideal para treinos intermediários."
+  },
+  {
+    "id": 43,
+    "name": "Kit Faixas de Resistência",
+    "brand": "Nike",
+    "category": "Fitness",
+    "price": 79.90,
+    "image": "https://m.media-amazon.com/images/I/71DtPnmugzL.jpg",    
+    "description": "Conjunto com 5 níveis de elasticidade."
+  },
+  {
+    "id": 44,
+    "name": "Rolo de Liberação Miofascial",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 59.90,
+    "image": "https://hidrolight.com.br/wp-content/uploads/2019/10/FL52-Rolo-De-Liberacao-Miofascial-e1571254568197.jpg",
+    "description": "Ideal para recuperação muscular."
+  },
+  {
+    "id": 45,
+    "name": "Corda de Pular Speed Rope",
+    "brand": "Everlast",
+    "category": "Fitness",
+    "price": 39.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT92Yw7xPgpqwiWG2OQxCPKQi63VRWnWl_iFVXNvMqaPgiCaRRVK3dbXRY-aaAL1zboTYBMs0h2nvUhD10bAtciSfIDkk98DonFgRLqgARGfxxeGpYfpNZ3NT_p&usqp=CAc",
+    "description": "Alta velocidade para treinos intensos."
+  },
+  {
+    "id": 46,
+    "name": "Luva de Academia Nike Pro",
+    "brand": "Nike",
+    "category": "Fitness",
+    "price": 59.90,
+    "image": "https://imgcentauro-a.akamaihd.net/1300x1300/77649983A1.jpg",
+    "description": "Proteção e aderência para levantamento."
+  },
+  {
+    "id": 47,
+    "name": "Tapete de Yoga Premium",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 119.90,
+    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTHh69TK1g3WYl268UZx-DKXAfAlaZn5IMPSgKEXYMjILqh9yBhmV9VbOP0w1pNo3ShQgpp7-HY0b5yii7U47pxNAyy3-cG4-dzJhfchSH7j1i9hXODgoyKdpRUUd24Z9Kx07ysGcRzLQ&usqp=CAc",
+    "description": "Tapete antiderrapante de alta densidade."
+  },
+  {
+    "id": 48,
+    "name": "Cinto de Musculação Leather",
+    "brand": "Everlast",
+    "category": "Fitness",
+    "price": 99.90,
+    "image": "https://www.ortofitness.com.br/wp-content/uploads/2022/04/DSC_1011-800x858.jpg",
+    "description": "Apoio lombar durante levantamento."
+  },
+  {
+    "id": 49,
+    "name": "Barra de Flexão Push-Up Stand",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 49.90,
+    "image": "https://m.media-amazon.com/images/I/61nqbGWQzuL.jpg",
+    "description": "Base estável para treino de peito e tríceps."
+  },
+  {
+    "id": 50,
+    "name": "Camiseta Nike Dri-Fit Training",
+    "brand": "Nike",
+    "category": "Fitness",
+    "price": 129.90,
+    "image": "https://imgcentauro-a.akamaihd.net/1200x1200/M0W77201A2.jpg",
+    "description": "Tecido respirável e leve."
+  },
+  {
+    "id": 51,
+    "name": "Short Adidas Aeroready",
+    "brand": "Adidas",
+    "category": "Fitness",
+    "price": 99.90,
+    "image": "https://assets.adidas.com/images/w_600,f_auto,q_auto/e100fb21e6504d37bf1fac5a012b8851_9366/Shorts_AEROREADY_Essentials_Chelsea_3-Stripes_Preto_GL0022_01_laydown.jpg",
+    "description": "Short confortável com secagem rápida."
+  },
+  {
+    "id": 52,
+    "name": "Garrafa Motivacional 2L",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 49.90,
+    "image": "https://m.media-amazon.com/images/I/6102K1Mt04L._AC_UF894,1000_QL80_.jpg",
+    "description": "Marcações de hidratação e alça lateral."
+  },
+  {
+    "id": 53,
+    "name": "Kit Anilhas 20kg",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 199.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/462274/kit_com_2_anilhas_pintadas_de_20_kg_cada_2499_1_22269199679481bbf2e824512164f71c.jpg",
+    "description": "Kit composto por placas de ferro fundido."
+  },
+  {
+    "id": 54,
+    "name": "Barra W (Rosca Diret)",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 139.90,
+    "image": "https://http2.mlstatic.com/D_886776-MLB97997674543_112025-O.jpg",
+    "description": "Formato anatômico para roscas confortáveis."
+  },
+  {
+    "id": 55,
+    "name": "Barra Reta 1,20m",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 129.90,
+    "image": "https://d1fitness.com.br/cdn/shop/files/01bBarraRetaMacicaCromada120cm.jpg?v=1707456041",
+    "description": "Ideal para supinos e agachamentos leves."
+  },
+  {
+    "id": 56,
+    "name": "Luvas Antiderrapantes",
+    "brand": "Adidas",
+    "category": "Fitness",
+    "price": 49.90,
+    "image": "https://m.media-amazon.com/images/I/616roe6X8QL._AC_UF1000,1000_QL80_.jpg",
+    "description": "Aderência e proteção para musculação."
+  },
+  {
+    "id": 57,
+    "name": "Camisa Dry-Fit Under Armour",
+    "brand": "Under Armour",
+    "category": "Fitness",
+    "price": 149.90,
+    "image": "https://static.dafiti.com.br/p/Under-Armour-Camiseta-Dry-Fit-Under-Armour-Masculina-Tech-Fit-1359378-Preto-G-8879-36753821-1-zoom.jpg",
+    "description": "Tecido tecnológico de alta performance."
+  },
+  {
+    "id": 58,
+    "name": "Bermuda Compressão Nike Pro",
+    "brand": "Nike",
+    "category": "Fitness",
+    "price": 129.90,
+    "image": "https://imgnike-a.akamaihd.net/1300x1300/000381IDA5.jpg",
+    "description": "Compressão ideal para treino intenso."
+  },
+  {
+    "id": 59,
+    "name": "Faixa Lombar Under Armour",
+    "brand": "Under Armour",
+    "category": "Fitness",
+    "price": 89.90,
+    "image": "https://i1.t4s.cz//products/1306538-001/under-armour-ua-men-s-braided-2-0-belt-281025-1306538-001-960.webp",
+    "description": "Apoio premium para levantamento."
+  },
+  {
+    "id": 60,
+    "name": "Cronômetro Digital Pro",
+    "brand": "G4 Sports",
+    "category": "Fitness",
+    "price": 49.90,
+    "image": "https://ispsaude.com.br/v2/_next/image?url=https%3A%2F%2Fprodutos.smartbr.com%2F000000000117964%2F640%2Fme04826a-01.png&w=3840&q=75",
+    "description": "Cronômetro com função de voltas."
+  },
+
+
+  {
+    "id": 61,
+    "name": "Luva de Boxe Everlast Pro Style",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 199.90,
+    "image": "https://m.magazineluiza.com.br/a-static/420x420/luva-de-boxe-everlast-pro-style-preta-16oz/combateseller/120001-prt-16oz/85d1c4c9198bee2b74a10e961f8b6921.jpeg",
+    "description": "Luva confortável e resistente para treinos."
+  },
+  {
+    "id": 62,
+    "name": "Luva de Boxe Adidas Hybrid 100",
+    "brand": "Adidas",
+    "category": "Lutas",
+    "price": 249.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/129217/luva_de_boxe_adidas_hybrid_100_preto_dourado_1724_1_20180612181142.jpg",
+    "description": "Design clássico e ótimo amortecimento."
+  },
+  {
+    "id": 63,
+    "name": "Luva Muay Thai Thai Style Premium",
+    "brand": "Fairtex",
+    "category": "Lutas",
+    "price": 349.90,
+    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQhZHpoopSWtrgrfsZ96VpWLuU7bda8c0iEHUu_KO6bvPP9JxOiDStguh0kcikjnuKeJXm_XrgyfKShZtBvXGodnHIPLUaq0K8VLFyAH5YmmDBxow6u30AWvexA05HKbdOKatN3Dw&usqp=CAc",
+    "description": "Modelo tradicional tailandês de alta qualidade."
+  },
+  {
+    "id": 64,
+    "name": "Luva Muay Thai Pro Impact",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 299.90,
+    "image": "https://www.clubedalutashop.com/media/tmp/webp/catalog/product/cache/1/image/800x/9df78eab33525d08d6e5fb8d27136e95/e/v/everlast--black-p00001201-01_1024x1024.webp", 
+    "description": "Proteção reforçada para impactos fortes."
+  },
+  {
+    "id": 65,
+    "name": "Kimono Jiu-Jitsu Branco",
+    "brand": "Mizuno",
+    "category": "Lutas",
+    "price": 299.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/877365/kimono_jiu_jitsu_pretorian_elite_branco_415_1_3c951ec8cb8105e32fc49cdbcf479927.jpg",
+    "description": "Kimono leve e resistente para treinos."
+  },
+  {
+    "id": 66,
+    "name": "Kimono Jiu-Jitsu Azul",
+    "brand": "Keiko",
+    "category": "Lutas",
+    "price": 279.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/1264532/kimono_masculino_sport_2_0_jiu_jitsu_gi_azul_kingz_273_1_2b5e9e6f72f52c9cafcde740f713a536.jpg",
+    "description": "Tecido durável e confortável."
+  },
+  {
+    "id": 67,
+    "name": "Short Muay Thai Preto",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 159.90,
+    "image": "https://m.media-amazon.com/images/I/816gAi+UYWL._AC_SL1500_.jpg",
+    "description": "Short tradicional, leve e resistente."
+  },
+  {
+    "id": 68,
+    "name": "Short Muay Thai Dragão",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 179.90,
+    "image": "https://row.venum.com/cdn/shop/products/1_252Fa_252F8_252Ff_252F1a8f95591be172489ff1bc861332851df7d5304d_FS_DRAGONSFLIGHT_BLACK_SAND_1500_01.jpg?v=1694778792",
+    "description": "Design agressivo com recortes laterais."
+  },
+  {
+    "id": 69,
+    "name": "Protetor Bucal Moldável",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 29.90,
+    "image": "https://cdn.awsli.com.br/600x450/1001/1001802/produto/163328296309c94dee5.jpg",
+    "description": "Proteção essencial contra impactos."
+  },
+  {
+    "id": 70,
+    "name": "Bandagem de Algodão 4,5m",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 29.90,
+    "image": "https://down-br.img.susercontent.com/file/842bd4b2758baad7908d9f35796fb71b_tn.webp",
+    "description": "Bandagem resistente para suporte dos pulsos."
+  },
+  {
+    "id": 71,
+    "name": "Caneleira Muay Thai Pro",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 199.90,
+    "image": "https://m.media-amazon.com/images/S/aplus-media/mg/f54513f8-56fa-47d4-8aed-98636e2c592b._SL300__.jpg",
+    "description": "Proteção reforçada para canelas."
+  },
+  {
+    "id": 72,
+    "name": "Aparador de Chute Profissional",
+    "brand": "Fairtex",
+    "category": "Lutas",
+    "price": 329.90,
+    "image": "https://static.wixstatic.com/media/8582e5_fc7ce9b6486742c3b3032cf76bc41e12~mv2.jpg/v1/fill/w_480,h_480,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/8582e5_fc7ce9b6486742c3b3032cf76bc41e12~mv2.jpg",
+    "description": "Equipamento essencial para treinos avançados."
+  },
+  {
+    "id": 73,
+    "name": "Mochila Venum Challenger",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 219.90,
+    "image": "https://m.media-amazon.com/images/I/4142pyMTQ3L._AC_SY1000_.jpg",
+    "description": "Mochila com enorme capacidade interna."
+  },
+  {
+    "id": 74,
+    "name": "Coquilla Masculina Everlast",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 49.90,
+    "image": "https://www.clubedalutashop.com/media/tmp/webp/catalog/product/cache/1/image/9df78eab33525d08d6e5fb8d27136e95/1/2/1273546_coquilha-protetor-genital-e-cintura-c3-foam-everlast-31854_z1_637359465067601522.webp",
+    "description": "Proteção essencial para treinos."
+  },
+  {
+    "id": 75,
+    "name": "Rashguard Compressão Manga Longa",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 199.90,
+    "image": "https://www.clubedalutashop.com/media/tmp/webp/catalog/product/cache/1/image/800x/9df78eab33525d08d6e5fb8d27136e95/g/c/gcml07_1.webp",
+    "description": "Camisa de compressão ideal para Jiu-Jitsu e grappling."
+  },
+  {
+    "id": 76,
+    "name": "Rashguard Manga Curta Pro",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 179.90,
+    "image": "https://cdn.awsli.com.br/2500x2500/1817/1817750/produto/238447692/rashguardblackbeltmangacurtavenum--2--wcswfm2kjd.jpg",
+    "description": "Maior mobilidade durante o treino."
+  },
+  {
+    "id": 77,
+    "name": "Calça Térmica Venum Black",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 159.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/450883/calca_de_compressao_jiu_jitsu_mma_tatto_black_venum_19598_1_703795112122ceef6296be47f54d3334.jpg",
+    "description": "Elasticidade e conforto superior."
+  },
+  {
+    "id": 78,
+    "name": "Capacete de Boxe Everlast",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 199.90,
+    "image": "https://a-static.mlcdn.com.br/%7Bw%7Dx%7Bh%7D/protetor-de-cabeca-capacete-boxe-everlast-core-headgear/notreino/00006520e/ecdba61953412350b69ecc1aa3f3a398.jpeg",
+    "description": "Proteção extra para treinos pesados."
+  },
+  {
+    "id": 79,
+    "name": "Saco de Pancada 1,20m",
+    "brand": "Everlast",
+    "category": "Lutas",
+    "price": 299.90,
+    "image": "https://imgcentauro-a.akamaihd.net/1200x1200/M0A35T02A1.jpg",
+    "description": "Saco resistente com enchimento uniforme."
+  },
+  {
+    "id": 80,
+    "name": "Saco de Pancada Venum 1m",
+    "brand": "Venum",
+    "category": "Lutas",
+    "price": 279.90,
+    "image": "https://ciadaesteira.com.br/images/64/resize/210/240/1620",
+    "description": "Modelo compacto e resistente."
+  },
+
+
+  {
+    "id": 81,
+    "name": "Bola de Futevôlei Penalty Pro",
+    "brand": "Penalty",
+    "category": "Futevôlei",
+    "price": 199.90,
+    "image": "https://cdn.sistemawbuy.com.br/arquivos/8835c833708c0a090e5f5dfdb71fe65f/produtos/665493938e144/bola-penalty-pro-futevolei-bco_preto-u-6654a0b513595.jpg",
+    "description": "Bola leve com ótimo controle para areia."
+  },
+  {
+    "id": 82,
+    "name": "Bola Mikasa FT-5 Original",
+    "brand": "Mikasa",
+    "category": "Futevôlei",
+    "price": 299.90,
+    "image": "https://static.netshoes.com.br/produtos/bola-de-futevolei-ft-5-mikasa/26/972-0029-026/972-0029-026_zoom1.jpg?ts=1762964415",
+    "description": "Modelo clássico oficial da modalidade."
+  },
+  {
+    "id": 83,
+    "name": "Short de Praia Masculino",
+    "brand": "Nike",
+    "category": "Futevôlei",
+    "price": 99.90,
+    "image": "https://imgnike-a.akamaihd.net/1300x1300/023496IDA8.jpg",
+    "description": "Short leve e confortável ideal para areia."
+  },
+  {
+    "id": 84,
+    "name": "Short Feminino Pro Beach",
+    "brand": "Adidas",
+    "category": "Futevôlei",
+    "price": 89.90,
+    "image": "https://sportime.cdn.magazord.com.br/img/2024/01/produto/90241/short-adidas-beach-feminino-11289-1-bfa15527403ea0cf0450d179530a91b3.jpg",
+    "description": "Modelo versátil e estiloso para praia."
+  },
+  {
+    "id": 85,
+    "name": "Óculos Esportivos para Sol",
+    "brand": "Oakley",
+    "category": "Futevôlei",
+    "price": 399.90,
+    "image": "https://cdn.awsli.com.br/1293/1293420/produto/143490280afedc3261a.jpg",
+    "description": "Proteção UV e conforto para jogos ao ar livre."
+  },
+  {
+    "id": 86,
+    "name": "Protetor Solar Esportivo FPS 70",
+    "brand": "Nivea",
+    "category": "Futevôlei",
+    "price": 39.90,
+    "image": "https://dmvfarma.vtexassets.com/arquivos/ids/240544/4005900308719_1.jpg?v=638536479862400000",
+    "description": "Proteção resistente à água e suor."
+  },
+  {
+    "id": 87,
+    "name": "Chapéu Praia Nike Dry",
+    "brand": "Nike",
+    "category": "Futevôlei",
+    "price": 129.90,
+    "image": "https://imgcentauro-a.akamaihd.net/1200x1200/M0ZYCH02A2.jpg",
+    "description": "Proteção solar com tecido leve."
+  },
+  {
+    "id": 88,
+    "name": "Térmica Manga Curta",
+    "brand": "Athleta",
+    "category": "Futevôlei",
+    "price": 69.90,
+    "image": "https://athletabrasil.com/cdn/shop/files/f15_2.jpg?v=1749374320",
+    "description": "Alta sustentação e conforto."
+  },
+  {
+    "id": 89,
+    "name": "Conjunto Regata e Shorts",
+    "brand": "Paralela",
+    "category": "Futevôlei",
+    "price": 149.90,
+    "image": "https://cdn.awsli.com.br/2500x2500/992/992433/produto/68522882/4837ec5d26.jpg",
+    "description": "Tecnolgia propria para Futevôlei ."
+  },
+  {
+    "id": 90,
+    "name": "Regata Adidas Praia",
+    "brand": "Adidas",
+    "category": "Futevôlei",
+    "price": 79.90,
+    "image": "https://17889.cdn.simplo7.net/static/17889/sku/roupas-regatas-regata-adidas-gc7866-own-the-run-aeroready-1683308868421.png",
+    "description": "Leve e ideal para dias ensolarados."
+  },
+  {
+    "id": 91,
+    "name": "Tornozeleira Beach Pro",
+    "brand": "G4 Sports",
+    "category": "Futevôlei",
+    "price": 39.90,
+    "image": "https://cdn.awsli.com.br/600x700/1322/1322665/produto/98788347f3e9a62088.jpg",
+    "description": "Estabilidade em terrenos irregulares."
+  },
+  {
+    "id": 92,
+    "name": "Kit 6 Bolas de Futevôlei",
+    "brand": "Poker",
+    "category": "Futevôlei",
+    "price": 59.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/671591/kit_6_bolas_de_futevolei_vulcanizada_poker_rio_15973_1_df93426aad790a7ac82e5f3a7780815d.jpg",
+    "description": "Kit de bolas profissionais."
+  },
+  {
+    "id": 93,
+    "name": "Rede de Futevôlei Oficial 8m",
+    "brand": "Penalty",
+    "category": "Futevôlei",
+    "price": 199.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/1153831/rede_de_futevolei_oficial_fio_2_0_pe_nylon_1_faixa_199_1_1084cb280110641befe79a52ff43ff3b.jpg",
+    "description": "Rede resistente ao sol e à maresia."
+  },
+  {
+    "id": 94,
+    "name": "Postes Ajustáveis Beach Sport",
+    "brand": "Penalty",
+    "category": "Futevôlei",
+    "price": 399.90,
+    "image": "https://http2.mlstatic.com/D_NQ_NP_640580-MLB49420558906_032022-O.webp",
+    "description": "Postes leves e ajustáveis para quadras."
+  },
+  {
+    "id": 95,
+    "name": "Mochila Nike Praia",
+    "brand": "Nike",
+    "category": "Futevôlei",
+    "price": 149.90,
+    "image": "https://images.tcdn.com.br/img/img_prod/1013519/mochila_nike_brsla_mesh_preta_9_0_26l_32743_1_9ea1f807dbf8f8f79f9927d7bba06df5.jpeg",
+    "description": "Mochila resistente com secagem rápida."
+  },
+  {
+    "id": 96,
+    "name": "Chinelo Nike Kawa Slide",
+    "brand": "Nike",
+    "category": "Futevôlei",
+    "price": 89.90,
+    "image": "https://static.allianzparqueshop.com.br/produtos/sandalia-infantil-nike-kawa-slide/26/D12-8720-026/D12-8720-026_zoom1.jpg?ts=1763436700",
+    "description": "Conforto premium para praia."
+  },
+  {
+    "id": 97,
+    "name": "Chinelo Adidas Adilette",
+    "brand": "Adidas",
+    "category": "Futevôlei",
+    "price": 99.90,
+    "image": "https://imgcentauro-a.akamaihd.net/1200x1200/93007531A10.jpg",
+    "description": "Clássico confortável resistente à água."
+  },
+  {
+    "id": 98,
+    "name": "Squeeze Térmica 1L",
+    "brand": "Adidas",
+    "category": "Futevôlei",
+    "price": 39.90,
+    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRM0vRuFhmw6US7Ppuxmkigf2mwF7sR8rBGmcp0YHUPFoaXeY_eWaih8T7SQlWiXZHcJiMOI5uh2ehcIZPoRwdT4eczxm4M80snRHJVsXluYglhxRQsL7XrU833SIY1_eiFdn_7pA&usqp=CAc",
+    "description": "Garrafa ideal para hidratação na praia."
+  },
+  {
+    "id": 99,
+    "name": "Toalha Beach DryFit",
+    "brand": "Nike",
+    "category": "Futevôlei",
+    "price": 49.90,
+    "image": "https://imgnike-a.akamaihd.net/1300x1300/004260IDA1.jpg",
+    "description": "Secagem rápida e tecido leve."
+  },
+  {
+    "id": 100,
+    "name": "Boné Adidas Beach Pro",
+    "brand": "Adidas",
+    "category": "Futevôlei",
+    "price": 69.90,
+    "image": "https://imgcentauro-a.akamaihd.net/1200x1200/96545831A8.jpg",
+    "description": "Boné com proteção UV e ajuste traseiro."
+  }
+]

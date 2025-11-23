@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <title>Seed Firestore</title>
+  <style>
+    body { font-family: system-ui, Arial, sans-serif; max-width: 720px; margin: 24px auto; }
+    input, button { padding:10px; margin:6px 0; }
+    .ok { color: #16a34a; }
+    .err { color: #dc2626; }
+  </style>
+</head>
+<body>
+  <h1>Seed Firestore (products)</h1>
+
+  <h3>1) Login (Firebase Auth)</h3>
+  <form id="loginForm">
+    <label>Email<br><input id="email" type="email" required></label><br>
+    <label>Senha<br><input id="senha" type="password" required></label><br>
+    <button type="submit">Entrar</button>
+    <span id="loginMsg"></span>
+  </form>
+
+  <h3>2) Inserir produtos</h3>
+  <button id="btnSeed" disabled>Inserir produtos no Firestore</button>
+  <div id="out"></div>
+
+  <script type="module">
+    import { firebaseConfig } from './assets/firebase-config.js';
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+    import { getFirestore, collection, doc, setDoc } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db   = getFirestore(app);
+
+    const $ = (sel) => document.querySelector(sel);
+    const out = $('#out'), msg = $('#loginMsg'), btn = $('#btnSeed');
+
+    onAuthStateChanged(auth, (user)=>{
+      if(user){
+        msg.textContent = 'Logado como ' + (user.email || user.uid);
+        msg.className = 'ok';
+        btn.disabled = false;
+      }else{
+        msg.textContent = 'Não autenticado';
+        msg.className = 'err';
+        btn.disabled = true;
+      }
+    });
+
+    $('#loginForm').addEventListener('submit', async (e)=>{
+      e.preventDefault();
+      try{
+        await signInWithEmailAndPassword(auth, $('#email').value.trim(), $('#senha').value.trim());
+      }catch(err){
+        msg.textContent = 'Erro: ' + err.message;
+        msg.className = 'err';
+      }
+    });
+
+    const sample = [
+      {id:'1', name:'Tênis RunX Pro',      price:399.90, category:'Corrida',    image_url:'assets/img/tenis1.jpg',   stock:40},
+      {id:'2', name:'Camisa DryFit Clube', price:149.00, category:'Futebol',    image_url:'assets/img/camisa1.jpg',  stock:60},
+      {id:'3', name:'Luva Grip Ultra',     price:89.90,  category:'Academia',   image_url:'assets/img/luva1.jpg',    stock:80},
+      {id:'4', name:'Meia Performance',    price:49.90,  category:'Acessórios', image_url:'assets/img/meia1.jpg',    stock:120},
+      {id:'5', name:'Bola Oficial Pro',    price:299.00, category:'Futebol',    image_url:'assets/img/bola1.jpg',    stock:30},
+      {id:'6', name:'Garrafa Térmica',     price:69.90,  category:'Acessórios', image_url:'assets/img/garrafa1.jpg', stock:100}
+    ];
+
+    btn.addEventListener('click', async ()=>{
+      out.innerHTML = '';
+      for (const p of sample){
+        try{
+          await setDoc(doc(collection(db,'products'), String(p.id)), p);
+          out.innerHTML += `<div class="ok">✔ Inserido: ${p.id} — ${p.name}</div>`;
+        }catch(err){
+          out.innerHTML += `<div class="err">✖ Erro ${p.id}: ${err.message}</div>`;
+        }
+      }
+      out.innerHTML += `<p class="ok">Concluído. Confira no Firestore → Data → products.</p>`;
+    });
+  </script>
+  <script type="module">
+    import { firebaseConfig } from './assets/firebase-config.js';
+
+  </script>
+  
+</body>
+</html>

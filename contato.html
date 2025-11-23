@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contato · G4 Sports</title>
+  <link rel="stylesheet" href="assets/style.css">
+  <script defer src="assets/script.js"></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="logo" href="index.html">G4 <span>Sports</span></a>
+  <nav class="nav">
+    <a href="index.html">Home</a>
+    <a href="loja.html">Loja</a>
+    <a href="carrinho.html">Carrinho <span id="cartCount" class="badge">0</span></a>
+    <a id="userLink" href="login.html">Login</a>
+    <a class="active" href="contato.html">Contato</a>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Contato</h1>
+  <form class="form" id="contatoForm">
+    <label>Nome <input type="text" id="nomeContato" required></label>
+    <label>Email <input type="email" id="emailContato" required></label>
+    <label>Mensagem <textarea id="msgContato" rows="4" required></textarea></label>
+    <button class="btn" type="submit">Enviar</button>
+  </form>
+</main>
+
+<footer class="site-footer"><p>Projeto acadêmico — Grupo 04</p></footer>
+</body>
+</html>
